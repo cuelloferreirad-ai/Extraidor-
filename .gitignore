@@ -1,0 +1,27 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+*.py[cod]
+
+# Local RAG data and generated processing artifacts
+libraries/
+knowledge/
+document_processor/output/
+*.sqlite3
+*.db
+
+# Source documents and local data (keep only the synthetic test fixture)
+*.pdf
+!document_processor/sample_data/prueba_documental.pdf
+Fuentes de conocimiento/
+
+# Local secrets, logs and editor state
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
